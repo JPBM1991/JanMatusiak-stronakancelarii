@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   title: "Polityka Prywatności i Cookies | Jan Matusiak - Radca Prawny",
   description:
     "Polityka Prywatności i Cookies kancelarii Jana Matusiaka - informacje o przetwarzaniu danych osobowych, plikach cookies i prawach użytkowników.",
+  alternates: {
+    canonical: "https://matusiak.legal/polityka-cookies",
+    languages: {
+      pl: "https://matusiak.legal/polityka-cookies",
+      en: "https://matusiak.legal/en/polityka-cookies",
+    },
+  },
 };
 
 const NAVY = "#2B3A4A";

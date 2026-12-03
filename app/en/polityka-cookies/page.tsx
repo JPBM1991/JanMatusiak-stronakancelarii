@@ -5,6 +5,13 @@ export const metadata: Metadata = {
   title: "Privacy & Cookies Policy | Jan Matusiak - Attorney at Law",
   description:
     "Privacy and Cookies Policy of Jan Matusiak's law firm - information on the processing of personal data, cookies, and user rights.",
+  alternates: {
+    canonical: "https://matusiak.legal/en/polityka-cookies",
+    languages: {
+      pl: "https://matusiak.legal/polityka-cookies",
+      en: "https://matusiak.legal/en/polityka-cookies",
+    },
+  },
 };
 
 const NAVY = "#2B3A4A";

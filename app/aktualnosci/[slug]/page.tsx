@@ -209,6 +209,7 @@ export default async function PostPage({
     "@type": "Article",
     headline: post.title,
     description: post.excerpt,
+    image: `https://matusiak.legal${post.image ?? "/jan-matusiak.jpg"}`,
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
     author: {
