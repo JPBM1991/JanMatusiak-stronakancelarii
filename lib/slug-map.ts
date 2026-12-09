@@ -23,6 +23,7 @@ export const plToEnSlugMap: Record<string, string> = {
   "fundacja-rodzinna-a-sukcesja-firmy": "family-foundation-and-business-succession",
   "pelnomocnictwo-forma-dokumentowa-ksh": "power-of-attorney-documentary-form-ksh",
   "interpretacja-gip-umowa-b2b": "gip-interpretation-b2b-contract",
+  "amlr-beneficjent-rzeczywisty-25-procent": "amlr-beneficial-owner-25-percent",
 };
 
 export const enToPlSlugMap: Record<string, string> = Object.fromEntries(
