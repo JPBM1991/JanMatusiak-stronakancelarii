@@ -24,6 +24,7 @@ export const plToEnSlugMap: Record<string, string> = {
   "pelnomocnictwo-forma-dokumentowa-ksh": "power-of-attorney-documentary-form-ksh",
   "interpretacja-gip-umowa-b2b": "gip-interpretation-b2b-contract",
   "amlr-beneficjent-rzeczywisty-25-procent": "amlr-beneficial-owner-25-percent",
+  "testament-ustny-zmiany-w-testamentach": "oral-will-changes-to-wills",
 };
 
 export const enToPlSlugMap: Record<string, string> = Object.fromEntries(
