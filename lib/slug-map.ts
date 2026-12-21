@@ -25,6 +25,7 @@ export const plToEnSlugMap: Record<string, string> = {
   "interpretacja-gip-umowa-b2b": "gip-interpretation-b2b-contract",
   "amlr-beneficjent-rzeczywisty-25-procent": "amlr-beneficial-owner-25-percent",
   "testament-ustny-zmiany-w-testamentach": "oral-will-changes-to-wills",
+  "dostep-fiskusa-do-rachunkow-bankowych": "tax-authority-access-to-bank-accounts",
 };
 
 export const enToPlSlugMap: Record<string, string> = Object.fromEntries(
