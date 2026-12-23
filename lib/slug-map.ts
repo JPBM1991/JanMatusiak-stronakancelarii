@@ -26,6 +26,7 @@ export const plToEnSlugMap: Record<string, string> = {
   "amlr-beneficjent-rzeczywisty-25-procent": "amlr-beneficial-owner-25-percent",
   "testament-ustny-zmiany-w-testamentach": "oral-will-changes-to-wills",
   "dostep-fiskusa-do-rachunkow-bankowych": "tax-authority-access-to-bank-accounts",
+  "zyczenia-swiateczne-2026": "seasons-greetings-2026",
 };
 
 export const enToPlSlugMap: Record<string, string> = Object.fromEntries(
