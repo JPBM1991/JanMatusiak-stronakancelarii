@@ -27,6 +27,7 @@ export const plToEnSlugMap: Record<string, string> = {
   "testament-ustny-zmiany-w-testamentach": "oral-will-changes-to-wills",
   "dostep-fiskusa-do-rachunkow-bankowych": "tax-authority-access-to-bank-accounts",
   "zyczenia-swiateczne-2026": "seasons-greetings-2026",
+  "rozdzielnosc-majatkowa-przelewy-bez-pit": "separate-property-family-transfers-no-pit",
 };
 
 export const enToPlSlugMap: Record<string, string> = Object.fromEntries(
